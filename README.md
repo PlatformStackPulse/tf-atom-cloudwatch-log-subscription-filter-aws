@@ -78,7 +78,7 @@ See [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) for detailed instructions.
 
 ```hcl
 module "log_subscription_filter" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-log-subscription-filter-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-cloudwatch-log-subscription-filter-aws.git?ref=v1.1.0"
 
   # tf-label identity (required for meaningful naming/tagging)
   namespace = "eg"
